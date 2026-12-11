@@ -120,7 +120,6 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 000010935;GOO;Vos, M.;Niet meer geregistreerd;2015-10-27;2023-05-08;Grote Plekweg 12;3520;ZONHOVEN;België
 000011022;DGO;Tageseinrichtung für Kinder Löwenzahn;Niet meer geregistreerd;2015-11-03;2023-09-03;Kastanienweg 19;46446;Emmerich am Rhein;Duitsland
 000011149;GOO;Wolf, E.J.N.;Niet meer geregistreerd;2015-11-18;2020-03-31;Familie-Wertheim-Strasse 23;48455;Bad Bentheim;Duitsland
-000011319;GOO;Knaub, K. & Akgül-Beskes, N.;Niet meer geregistreerd;2015-12-10;2019-12-10;Dyck 6;41334;Nettetal;Duitsland
 000011344;DGO;Przedszkole Rodzinne 'Madrowscy';Niet meer geregistreerd;2015-12-16;2019-12-16;Wielkopolska 7;78-100;Kolobrzeg;Polen
 000011356;GOO;De Debberkes;Niet meer geregistreerd;2015-12-15;2019-12-15;Gasthuisveld 59;3680;Maaseik;België
 000011381;GOO;Roso, A.;Niet meer geregistreerd;2015-12-17;2019-12-17;Zum Wiesengrund 6;52538;Selfkant-Wehr;Duitsland
@@ -1322,6 +1321,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 028533252;DGO;Vuggestue Lilletop;Geregistreerd;2024-09-22;2028-09-22;Gamle Carlsberg Vej 5;1799;Kopenhagen;Denemarken
 028612735;GOO;Ludewig, S;Geregistreerd;2026-10-08;2030-10-08;Am Pöllenweg 3;52511;Geilenkirchen;Duitsland
 029185476;DGO;Kinderopvang Le Village;Geregistreerd;2026-01-30;2030-01-30;Hoofdstraat 10;3941;Eksel (Hechtel-Eksel);België
+029617844;BSO;BKO Park;Geregistreerd;2026-09-04;2030-09-04;Dorpsstraat 63 A;2950;Kapellen;België
 029877362;GOO;Van Gastel, A.;Geregistreerd;2026-08-15;2028-04-13;Kardinal Galen Strasse 7;47652;Weeze;Duitsland
 030052427;DGO;Kita Die Spürnasen;Geregistreerd;2024-10-31;2028-10-31;Berliner Strasse 58;49824;Emlichheim;Duitsland
 030112990;BSO;Ukke-Puk Basisschool 't Willerke;Geregistreerd;2024-09-05;2028-09-05;Langstraat 4;3740;Bilzen - Waltwilder;België
@@ -1391,6 +1391,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 050589349;DGO;KidsEnZo;Geregistreerd;2026-04-23;2030-04-23;Maaseikerlaan 30;3680;Neeroeteren;België
 050984263;DGO;Tutters & Bellen - De Unief;Geregistreerd;2025-04-07;2029-04-07;Keizerstraat 71;2000;Antwerpen;België
 051102560;GOO;Schneller, K.;Geregistreerd;2025-10-28;2027-07-01;Klosterfeld 22;47589;Uedem;Duitsland
+051425993;GOO;Landman-Elemans, S.;Geregistreerd;2026-11-05;2030-10-28;Im Schlop 15;47559;Kranenburg;Duitsland
 051850667;BSO;BKO-Minderhout Vrije Kleuterschool;Geregistreerd;2026-08-25;2030-08-25;Schoolstraat 10;2322;Minderhout;België
 051906387;DGO;Zonnetje Hoboken - Krekelstraat;Geregistreerd;2025-10-27;2029-10-27;Krekelstraat 44;2660;Hoboken;België
 052339671;DGO;Ladybug Creche & Montessori;Niet meer geregistreerd;2024-10-24;2025-12-31;85 Ranelagh Road;D06 FX53;Dublin;Ierland
@@ -1476,6 +1477,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 079973504;DGO;Kinderdagverblijf Meneertjes en Mevrouwtjes;Geregistreerd;2024-08-25;2028-08-25;Provincieweg 144;9552;Borsbeke;België
 080466722;DGO;Blydhove;Geregistreerd;2025-01-14;2029-01-14;Generaal Lemanlaan 145 A;8310;Assebroek;België
 080666693;DGO;OS Orehek Kranj;Geregistreerd;2024-09-30;2028-09-30;Zasavska cesta 53A;4000;Kranj;Slovenië
+080873959;DGO;Kinderdagverblijf Robbedoes;Geregistreerd;2026-09-09;2030-09-09;Jan Stobbaertslaan 56;1030;Schaarbeek;België
 081099101;DGO;Kihz Hönggerberg;Geregistreerd;2026-01-06;2029-12-31;Hönggerbergring 39;8093;Zürich;Zwitserland
 081472183;DGO;Helan Kinderopvang - Aventurenatelier;Geregistreerd;2026-11-04;2030-11-04;Twee netenstraat 64 bus 2;2060;Antwerpen;België
 081818841;GOO;De Riddertjes;Geregistreerd;2024-10-24;2028-10-24;Steenweg op Kleine Brogel 68;3950;Kaulille;België
