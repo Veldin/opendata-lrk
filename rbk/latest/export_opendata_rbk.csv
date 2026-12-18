@@ -38,7 +38,6 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 000004170;BSO;IBO Robbedoes - Centrum;Niet meer geregistreerd;2014-04-14;2022-03-23;Jaak Tassetstraat 20 bus 1;3910;Neerpelt;België
 000004200;GOO;Engelbert, H.;Niet meer geregistreerd;2014-04-16;2021-12-13;Hilarion Thanslaan 54;3621;Rekem;België
 000004248;BSO;Villa Kakelbont - Rekem;Niet meer geregistreerd;2014-05-06;2021-12-27;Populierenlaan 30;3621;Rekem;België
-000004297;DGO;Kinderdagverblijf Luierland;Niet meer geregistreerd;2014-04-17;2019-12-17;Brugstraat 8a bus A;3630;Maasmechelen;België
 000004376;DGO;Kinderdagverblijf Karbonkeltje VZW;Niet meer geregistreerd;2014-04-22;2022-03-02;Maesensveld 3;3900;Overpelt;België
 000004583;BSO;Robbedoes Maaseik;Geregistreerd;2014-04-30;2029-03-18;Sportlaan 6;3680;Maaseik;België
 000004704;BSO;Kinderclub;Niet meer geregistreerd;2014-05-16;2025-07-23;Frans van Hamstraat 5-7;3920;Lommel;België
@@ -120,9 +119,6 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 000010935;GOO;Vos, M.;Niet meer geregistreerd;2015-10-27;2023-05-08;Grote Plekweg 12;3520;ZONHOVEN;België
 000011022;DGO;Tageseinrichtung für Kinder Löwenzahn;Niet meer geregistreerd;2015-11-03;2023-09-03;Kastanienweg 19;46446;Emmerich am Rhein;Duitsland
 000011149;GOO;Wolf, E.J.N.;Niet meer geregistreerd;2015-11-18;2020-03-31;Familie-Wertheim-Strasse 23;48455;Bad Bentheim;Duitsland
-000011344;DGO;Przedszkole Rodzinne 'Madrowscy';Niet meer geregistreerd;2015-12-16;2019-12-16;Wielkopolska 7;78-100;Kolobrzeg;Polen
-000011356;GOO;De Debberkes;Niet meer geregistreerd;2015-12-15;2019-12-15;Gasthuisveld 59;3680;Maaseik;België
-000011381;GOO;Roso, A.;Niet meer geregistreerd;2015-12-17;2019-12-17;Zum Wiesengrund 6;52538;Selfkant-Wehr;Duitsland
 000011411;GOO;Mahler, V.;Niet meer geregistreerd;2015-12-29;2019-12-29;Dachsweg 18;49835;Wietmarschen;Duitsland
 000011435;GOO;Brüggemann, S.;Niet meer geregistreerd;2016-01-05;2020-01-05;Mühlenhoeksweg 7A;47625;Kevelaer;Duitsland
 000011447;GOO;De Laat, A.;Niet meer geregistreerd;2016-01-12;2020-01-12;Scholtenstrasse 27;47533;Kleve;Duitsland
@@ -1101,13 +1097,13 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 000024946;GOO;Tijink, I.;Niet meer geregistreerd;2023-01-01;2023-09-01;Mersch 20;48455;Bad Bentheim;Duitsland
 000024958;DGO;Villa Vrolijk Neerpelt;Geregistreerd;2022-11-29;2030-07-30;Haagdoornstraat 66;3910;Neerpelt (Pelt);België
 000024971;GOO;Wiggins, C.;Niet meer geregistreerd;2022-12-01;2026-12-01;15 Demontfort Rise;SG12 ODQ;Ware, Hertfordshire;Groot Brittannië
-000024983;DGO;Atlantis;Geregistreerd;2022-12-15;2026-12-15;Hanendreef 16 bus A;2930;Brasschaat;België
-000024995;DGO;Kinderdagverblijf Eigenwijs;Geregistreerd;2022-12-15;2026-12-15;Fortbaan 79;2900;Schoten;België
-000025008;DGO;Private Kindergarten -  Hopscotch;Geregistreerd;2022-12-12;2026-12-12;Agias Triados 93;19400;Koropi;Griekenland
-000025021;BSO;Kinderparadijs-Centrum;Geregistreerd;2022-12-14;2026-12-14;Mulkerstraat 1;3700;Tongeren;België
+000024983;DGO;Atlantis;Niet meer geregistreerd;2022-12-15;2026-12-15;Hanendreef 16 bus A;2930;Brasschaat;België
+000024995;DGO;Kinderdagverblijf Eigenwijs;Niet meer geregistreerd;2022-12-15;2026-12-15;Fortbaan 79;2900;Schoten;België
+000025008;DGO;Private Kindergarten -  Hopscotch;Niet meer geregistreerd;2022-12-12;2026-12-12;Agias Triados 93;19400;Koropi;Griekenland
+000025021;BSO;Kinderparadijs-Centrum;Niet meer geregistreerd;2022-12-14;2026-12-14;Mulkerstraat 1;3700;Tongeren;België
 000025033;BSO;Kinderopvang 't Ittertuintje;Geregistreerd;2022-12-15;2026-12-15;Opitterkiezel 240;3960;Bree;België
 000025045;DGO;Calimera;Geregistreerd;2022-12-19;2026-12-19;Sint-Bernardsesteenweg 460 bus A;2660;Hoboken;België
-000025057;DGO;Babytown;Geregistreerd;2022-12-16;2026-12-16;Tereken 138;9100;Sint-Niklaas;België
+000025057;DGO;Babytown;Geregistreerd;2022-12-16;2030-11-17;Tereken 138;9100;Sint-Niklaas;België
 000025069;DGO;Kinderdagverblijf Baloe;Geregistreerd;2022-12-21;2026-12-21;Breestraat 173;9200;Dendermonde;België
 000025070;DGO;Kath. Kindergartens Don Bosco;Geregistreerd;2022-12-21;2030-07-02;Liemarstrasse 22;48691;Vreden;Duitsland
 000025082;DGO;TotUP;Geregistreerd;2022-12-27;2026-12-27;Avenue des Morgines 12;1213;Petit-Lancy;Zwitserland
@@ -1267,6 +1263,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 011373271;DGO;Zonnetje Etterbeek;Geregistreerd;2025-01-27;2029-01-27;Generaal Lemanstraat 33-35;1040;Etterbeek;België
 011673977;DGO;Alles Kids Kinderopvang;Geregistreerd;2024-03-19;2028-03-19;Kaulillerweg 69 bus 3;3910;Sint-Huibrechts-Lille;België
 012087348;DGO;Kath. Tageseinrichtung für Kinder 'Arche Noah';Geregistreerd;2025-05-28;2029-05-28;Overbergstrasse 3;47533;Kleve;Duitsland
+012383764;DGO;Het Speelpaleis;Geregistreerd;2026-11-18;2030-11-18;Pastorijstraat 1;9160;Lokeren;België
 012500951;DGO;1,2,3 Mes petits pas;Geregistreerd;2025-03-26;2029-03-26;Berckmansstraat 117;1060;Sint-Gillis;België
 012704854;DGO;Apple Tree Creche;Geregistreerd;2025-03-30;2029-03-30;Chaussee de Charleroi  167;1060;Brussel - Saint Gilles;België
 012776865;GOO;Loock, S.;Geregistreerd;2025-11-18;2029-01-04;Robertstrasse 6;47533;Kleve;Duitsland
@@ -1330,6 +1327,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 030357809;DGO;Ninano;Geregistreerd;2024-07-01;2028-07-01;Brugstraat 106 bus GV;2960;Sint-Job-in 't Goor;België
 030463233;DGO;Babybulles;Geregistreerd;2024-08-27;2028-08-27;rue Saint Germain 166;4861;Soiron;België
 030714199;DGO;'t Vliegertje;Geregistreerd;2024-11-24;2028-11-24;Hoekstraat 50;3910;Neerpelt;België
+030836207;DGO;Kath. Tageseinrichtung für Kinder St. Martinus;Geregistreerd;2026-10-30;2030-10-30;Streuffstrasse 4;46446;Emmerich am Rhein;Duitsland
 031563417;DGO;Fir Cones Day Nursery;Geregistreerd;2025-03-17;2029-03-17;Firs School, 45 Newton Lane;CH2 2HJ;Chester;Engeland
 031680513;DGO;'t Wit Konijntje;Geregistreerd;2025-09-26;2029-09-26;Hertogstraat 176;3001;Heverlee (Leuven);België
 031738795;DGO;Städt. Tageseinrichtung für Kinder  'Die Wühlmäuse';Geregistreerd;2025-05-09;2029-05-09;Steinshütte 10;41179;Mönchengladbach;Duitsland
