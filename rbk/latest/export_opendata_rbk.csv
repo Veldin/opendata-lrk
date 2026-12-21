@@ -408,7 +408,6 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 000015568;DGO;De Ketjes;Niet meer geregistreerd;2018-01-18;2022-01-18;Dambordstraat 25;1000;Brussel;België
 000015581;DGO;Biki;Niet meer geregistreerd;2018-01-19;2022-01-19;Baron de Celleslaan 14;2650;Edegem;België
 000015593;BSO;'t Klim-Op-Ke Heusden-centrum;Niet meer geregistreerd;2018-01-23;2026-01-21;Kerkenblookstraat 7;3550;Heusden-Zolder;België
-000015611;DGO;La Casa Del Bambino SRL;Niet meer geregistreerd;2018-01-24;2019-12-21;Via G. Garibaldi 20;36070;Brogliano (Vicenza);Italië
 000015623;GOO;Berndsen, P.;Niet meer geregistreerd;2018-01-26;2026-06-17;Alte 's-Heerenbergerstrasse 46;46446;Emmerich;Duitsland
 000015635;DGO;Van Heertum, S.;Niet meer geregistreerd;2018-02-05;2022-02-05;Magerman 32;2360;Oud-Turnhout;België
 000015647;GOO;Van Heek, L.;Niet meer geregistreerd;2017-12-20;2021-12-20;Neuenhof 11a;47559;Kranenburg;Duitsland
@@ -1524,7 +1523,7 @@ lrk_id;type_oko;actuele_naam_oko;status;begin_datum_inschrijving;eind_datum_insc
 093803928;GOO;Stouten, S.;Geregistreerd;2026-02-17;2030-02-17;Rolstraat 6;3631;Maasmechelen;België
 093907217;BSO;Speelkreek;Geregistreerd;2025-04-29;2029-04-29;Kreek 1 bus F;9130;Kieldrecht (Beveren);België
 094042998;DGO;Kinderdagverblijf Olli;Geregistreerd;2024-04-19;2028-04-19;Tielendorp 44;2460;Tielen;België
-094263619;DGO;Bobijn;Geregistreerd;2026-07-30;2030-07-30;Van Luppenstraat 50;2018;Antwerpen;België
+094263619;DGO;Bobijn;Geregistreerd;2026-01-01;2030-01-01;Van Luppenstraat 50;2018;Antwerpen;België
 094436587;GOO;Renn, S.;Geregistreerd;2025-09-02;2029-09-02;Gartenstrasse 9;47551;Bedburg-Hau;Duitsland
 094619931;BSO;Het Klokhuisje;Geregistreerd;2024-06-20;2028-06-20;Daaleindestraat 5;3720;Kortessem;België
 094704259;DGO;Kindertagesstätte Gädemji;Niet meer geregistreerd;2024-07-18;2025-03-31;Rathausgasse 8;7250;KLOSTERS;Zwitserland
