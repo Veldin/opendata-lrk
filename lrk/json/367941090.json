@@ -6,11 +6,15 @@
     "aantal_kindplaatsen": 6,
     "status": "Ingeschreven",
     "inschrijfdatum": "01-12-2026",
-    "opvanglocatie_adres": "Opvang bij de vraagouder",
+    "opvanglocatie_adres": "Gravendijk 5a ",
+    "opvanglocatie_postcode": "7665SJ",
+    "opvanglocatie_woonplaats": "Albergen",
+    "bag_id": "0183010011088102",
     "naam_houder": "Pouwels Oude Nijhuis",
     "contact_telefoon": "''",
     "cbs_code": "183",
     "verantwoordelijke_gemeente": "Tubbergen",
-    "gastouderbureau_1": "190734243",
+    "gastouderbureau_1": "149157496",
+    "gastouderbureau_2": "190734243",
     "lrk_url": "https://www.landelijkregisterkinderopvang.nl/pp/#/inzien/oko/gegevens/c8393bbd-82d6-4147-b7e7-5cdb73161ad7"
 }
